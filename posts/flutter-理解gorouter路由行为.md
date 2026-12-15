@@ -1,5 +1,5 @@
 ---
-title: [Flutter]理解GoRouter路由行为
+title: "[Flutter]理解GoRouter路由行为"
 date: 2026-12-15T04:53:26.407Z
 ---
 
